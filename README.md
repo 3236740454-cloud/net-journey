@@ -2,6 +2,8 @@
 
 **在线体验**：https://3236740454-cloud.github.io/net-journey/
 
+**配套课程 · 第 3 课 HTTP 协议**：https://3236740454-cloud.github.io/net-journey/http/ （17 章单页：报文 · URL · 方法 · 状态码 · 头部 · Cookie · 缓存 · 连接 / HTTPS · 内容与上传 · 重定向 · API · 工具 · 安全 · 30 题测验 · 215 条术语表）
+
 一页交互式教学演示站：跟着一条真实感十足的留言请求（`POST https://ketang.example.com:8888/api/messages`），从浏览器输入框一路走到数据库落盘再返回页面，共 **9 个运行节点 + 2 条横切轨道**，收拢成**三幕舞台**：
 
 - **第一幕 你的设备**：01 客户端与浏览器
